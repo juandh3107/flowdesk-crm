@@ -1,5 +1,7 @@
 # FlowDesk — CRM, Tablero Kanban y Facturación Web
 
+🌐 **Demo en vivo:** https://flowdesk-crm-tau.vercel.app
+
 Aplicación web operativa 100% funcional diseñada para freelancers y agencias digitales, enfocada en gestión de clientes, seguimiento de entregables técnicos y emisión de presupuestos/facturas con cálculo fiscal en tiempo real.
 
 ## Funcionalidades
@@ -8,6 +10,3 @@ Aplicación web operativa 100% funcional diseñada para freelancers y agencias d
 - **CRM de Clientes:** alta, edición, búsqueda, estado (`Activo` / `Prospecto`) y total facturado calculado automáticamente.
 - **Constructor de Facturas:** múltiples conceptos dinámicos, descuentos e IVA en tiempo real, marcado rápido de cobro, **exportación a CSV** y **vista de impresión / PDF** limpia (`@media print`).
 - **Bilingüe (ES / EN), Modo Claro/Oscuro y Respaldo JSON:** persistencia local con exportación/importación de datos y restauración de demo en un clic.
-
-## Despliegue en Vercel
-Importa este repositorio en [vercel.com](https://vercel.com) con preset **Other** (sin build step requerido) para obtener una demo instantánea lista para compartir en LinkedIn y CV.
